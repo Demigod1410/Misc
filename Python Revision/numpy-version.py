@@ -17,7 +17,8 @@ print (Arr1)
 Arr1[0][0] = 5
 print (Arr1)
 
-Arr2 [0][0] = 10
+Arr2 = np.zeros((3, 4))
+Arr2[0][0] = 10
 print (Arr2, type(Arr2))
 
 
